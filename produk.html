@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produk | Toko Pastel</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:#fdf6f9;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  background:linear-gradient(90deg, #f374cf, #b024f1);
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:999;
+}
+
+.logo{
+  color:#fff;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.menu a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:20px;
+}
+
+.menu a:hover{
+  color:#4b3f72;
+}
+
+/* ===== CONTENT ===== */
+.container{
+  margin-top:90px;
+  padding:30px;
+}
+
+.products{
+  column-count: 4;
+  column-gap: 20px;
+}
+
+
+.products img{
+  width:100%;
+  margin-bottom:20px;
+  border-radius:15px;
+  display:block;
+  break-inside: avoid;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.products img:hover{
+  transform:scale(1.04);
+}
+ footer {
+            margin-top: 60px;
+            background-color: #a6c1ee;
+            color: #fff;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: #4b3f72;
+        }
+
+
+/* ===== RESPONSIVE ===== */
+/* @media (max-width:1024px){
+  .products{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media (max-width:600px){
+  .products{
+    grid-template-columns:1fr;
+  }
+} */
+@media (max-width:1024px){
+  .products{
+    column-count:2;
+  }
+}
+
+@media (max-width:600px){
+  .products{
+    column-count:1;
+  }
+}
+/* MODAL */
+.modal{
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+.modal-img{
+  max-width:90%;
+  max-height:90%;
+  border-radius:15px;
+}
+
+.close{
+  position:absolute;
+  top:20px;
+  right:30px;
+  color:#fff;
+  font-size:35px;
+  cursor:pointer;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Toko Kue</div>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="produk.html">Produk</a>
+    <a href="https://wa.me/6287840573650">Kontak</a>
+  </div>
+</nav>
+<!-- MODAL -->
+<div class="modal" id="imgModal">
+  <span class="close" onclick="closeModal()">×</span>
+  <img class="modal-img" id="modalImg">
+</div>
+
+
+<!-- CONTENT FOTO PRODUK -->
+<div class="container">
+  <div class="products">
+    <img src="https://images.pexels.com/photos/2144200/pexels-photo-2144200.jpeg"  onclick="openModal(this.src)">
+>
+    <img src="https://images.pexels.com/photos/2067436/pexels-photo-2067436.jpeg" onclick="openModal(this.src)">>
+    <img src="https://images.pexels.com/photos/2567854/pexels-photo-2567854.png" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/1366710/pexels-photo-1366710.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/10509041/pexels-photo-10509041.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/5365902/pexels-photo-5365902.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/972838/pexels-photo-972838.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/2144200/pexels-photo-2144200.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/2067436/pexels-photo-2067436.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/2567854/pexels-photo-2567854.png" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/1366710/pexels-photo-1366710.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/10509041/pexels-photo-10509041.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/5365902/pexels-photo-5365902.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg" onclick="openModal(this.src)">
+    <img src="https://images.pexels.com/photos/972838/pexels-photo-972838.jpeg" onclick="openModal(this.src)">
+  </div>
+</div>
+<footer id="kontak">
+        <p>Hubungi Kami</p>
+        <p>
+            <a href="#">Instagram</a> |
+            <a href="#">Twitter</a> |
+            <a href="#">WhatsApp</a>
+        </p>
+        <p>© 2026 Toko Kue</p>
+    </footer>
+<script>
+function openModal(imgSrc){
+  document.getElementById("imgModal").style.display = "flex";
+  document.getElementById("modalImg").src = imgSrc;
+}
+
+function closeModal(){
+  document.getElementById("imgModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>

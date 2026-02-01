@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Toko Pastel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #fdf6f9;
+           
+        }
+
+        /* ===== NAVBAR ===== */
+        nav {
+            background: linear-gradient(90deg, #f374cf, #b024f1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav.scrolled {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .logo {
+
+            font-size: 24px;
+            font-weight: bold;
+            color: #070707;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: #fff;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .menu a:hover {
+            color: #4b3f72;
+        }
+
+        /* ===== CONTENT ===== */
+        .container {
+            margin-top: 60px;
+            padding: 50px;
+        }
+
+
+
+
+        .title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #4b3f72;
+        }
+
+        .wa-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: #fff;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+            z-index: 999;
+        }
+
+        .wa-float:hover {
+            transform: scale(1.1);
+        }
+
+
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+            color: #4b3f72;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #ff6f91;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ffb6c1;
+            color: #fff;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff6f91;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            margin-top: 60px;
+            background-color: #a6c1ee;
+            color: #fff;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: #4b3f72;
+        }
+
+        
+
+        /* ===== RESPONSIVE ===== */
+
+        @media (max-width: 1000px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .products {
+                grid-template-columns: 2fr;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Toko kue</div>
+        <!-- <div class="hamburger" onclick="toggleMenu()">☰</div> -->
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="produk.html">Produk</a>
+            <a href="https://wa.me/6287840573650">Kontak</a>
+        </div>
+    </nav>
+    <!-- SLIDER PRODUK -->
+   
+
+
+    <!-- CONTENT -->
+    <div class="container" id="produk">
+        <div class="title">Produk Kami</div>
+        <a href="https://wa.me/6287840573650" class="wa-float" target="_blank">💬</a>
+
+
+        <div class="products">
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2144200/pexels-photo-2144200.jpeg" alt="">
+                <h3>Produk A</h3>
+                <p>Produk berkualitas tinggi dan tahan lama.</p>
+                <div class="price">Rp 50.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2067436/pexels-photo-2067436.jpeg" alt="">
+                <h3>Produk B</h3>
+                <p>Desain modern dengan warna pastel.</p>
+                <div class="price">Rp 75.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2567854/pexels-photo-2567854.png" alt="">
+                <h3>Produk C</h3>
+                <p>Nyaman digunakan sehari-hari.</p>
+                <div class="price">Rp 90.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/972838/pexels-photo-972838.jpeg" alt="">
+                <h3>Produk D</h3>
+                <p>Cocok untuk hadiah dan koleksi.</p>
+                <div class="price">Rp 120.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg" alt="">
+                <h3>Produk A</h3>
+                <p>Produk berkualitas tinggi dan tahan lama.</p>
+                <div class="price">Rp 50.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/5365902/pexels-photo-5365902.jpeg" alt="">
+                <h3>Produk B</h3>
+                <p>Desain modern dengan warna pastel.</p>
+                <div class="price">Rp 75.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/10509041/pexels-photo-10509041.jpeg" alt="">
+                <h3>Produk C</h3>
+                <p>Nyaman digunakan sehari-hari.</p>
+                <div class="price">Rp 90.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/972838/pexels-photo-972838.jpeg" alt="">
+                <h3>Produk D</h3>
+                <p>Cocok untuk hadiah dan koleksi.</p>
+                <div class="price">Rp 120.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2144200/pexels-photo-2144200.jpeg" alt="">
+                <h3>Produk A</h3>
+                <p>Produk berkualitas tinggi dan tahan lama.</p>
+                <div class="price">Rp 50.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2067436/pexels-photo-2067436.jpeg" alt="">
+                <h3>Produk B</h3>
+                <p>Desain modern dengan warna pastel.</p>
+                <div class="price">Rp 75.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/2567854/pexels-photo-2567854.png" alt="">
+                <h3>Produk C</h3>
+                <p>Nyaman digunakan sehari-hari.</p>
+                <div class="price">Rp 90.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+
+            <div class="card">
+                <img src="https://images.pexels.com/photos/972838/pexels-photo-972838.jpeg" alt="">
+                <h3>Produk D</h3>
+                <p>Cocok untuk hadiah dan koleksi.</p>
+                <div class="price">Rp 120.000</div>
+                <a href="#" class="btn">Beli</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="kontak">
+        <p>Hubungi Kami</p>
+        <p>
+            <a href="https://www.instagram.com/danuilalang">Instagram</a> |
+            <a href="mailto:danuilalang@gmail.com">Email</a> |
+            <a href="https://wa.me/6287840573650">WhatsApp</a>
+        </p>
+        <p>© 2026 Toko Kue </p>
+    </footer>
+    <script>
+        window.addEventListener("scroll", function () {
+            const nav = document.querySelector("nav");
+            nav.classList.toggle("scrolled", window.scrollY > 10);
+        });
+    </script>
+</body>
+
+
+</html>
